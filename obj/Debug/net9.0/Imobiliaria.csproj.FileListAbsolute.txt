@@ -1,0 +1,14 @@
+C:\Users\Pichau\Desktop\Imobiliaria\obj\Debug\net9.0\Imobiliaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pichau\Desktop\Imobiliaria\obj\Debug\net9.0\Imobiliaria.AssemblyInfoInputs.cache
+C:\Users\Pichau\Desktop\Imobiliaria\obj\Debug\net9.0\Imobiliaria.AssemblyInfo.cs
+C:\Users\Pichau\Desktop\Imobiliaria\obj\Debug\net9.0\Imobiliaria.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Desktop\Imobiliaria\bin\Debug\net9.0\Imobiliaria.exe
+C:\Users\Pichau\Desktop\Imobiliaria\bin\Debug\net9.0\Imobiliaria.deps.json
+C:\Users\Pichau\Desktop\Imobiliaria\bin\Debug\net9.0\Imobiliaria.runtimeconfig.json
+C:\Users\Pichau\Desktop\Imobiliaria\bin\Debug\net9.0\Imobiliaria.dll
+C:\Users\Pichau\Desktop\Imobiliaria\bin\Debug\net9.0\Imobiliaria.pdb
+C:\Users\Pichau\Desktop\Imobiliaria\obj\Debug\net9.0\Imobiliaria.dll
+C:\Users\Pichau\Desktop\Imobiliaria\obj\Debug\net9.0\refint\Imobiliaria.dll
+C:\Users\Pichau\Desktop\Imobiliaria\obj\Debug\net9.0\Imobiliaria.pdb
+C:\Users\Pichau\Desktop\Imobiliaria\obj\Debug\net9.0\Imobiliaria.genruntimeconfig.cache
+C:\Users\Pichau\Desktop\Imobiliaria\obj\Debug\net9.0\ref\Imobiliaria.dll
